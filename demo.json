@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {"id": "atlas", "revision": "r2", "expected": "The Paper Atlas"},
+    {"id": "river", "revision": "r2", "expected": "A River in June"},
+    {"id": "garden", "revision": "r2", "expected": "A Garden of Bells"},
+    {"id": "moon", "revision": "r2", "expected": "Moon Over Cedar"},
+    {"id": "shelf", "revision": "r2", "expected": "The Blue Shelf"}
+  ],
+  "baseline": {
+    "release": "fictional-release-a",
+    "records": [
+      {"id": "atlas", "revision": "r2", "output": "The Paper Atlas", "latency_ms": 300, "route": "local"},
+      {"id": "river", "revision": "r2", "output": "A River In June", "latency_ms": 400, "route": "local"},
+      {"id": "garden", "revision": "r2", "output": "A Garden of Bells", "latency_ms": 500, "route": "local"},
+      {"id": "moon", "revision": "r2", "output": "Moon Over Cedar", "latency_ms": 400, "route": "local"},
+      {"id": "shelf", "revision": "r2", "output": "The Blue Shelf", "latency_ms": 450, "route": "local"}
+    ]
+  },
+  "candidate": {
+    "release": "fictional-release-b",
+    "records": [
+      {"id": "atlas", "revision": "r2", "output": "The Paper Atlas", "latency_ms": 200, "route": "local"},
+      {"id": "river", "revision": "r2", "output": "A River in June", "latency_ms": 350, "route": "local"},
+      {"id": "garden", "revision": "r2", "output": "A Garden Of Bells", "latency_ms": 200, "route": "local"},
+      {"id": "moon", "revision": "r1", "output": "Moon Over Cedar", "latency_ms": 100, "route": "local"},
+      {"id": "shelf", "revision": "r2", "output": "The Blue Shelf", "latency_ms": 150, "route": "cloud"}
+    ]
+  }
+}
